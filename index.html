@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aptitude AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="streak">🔥 Streak: <span id="streak">0</span></div>
+
+  <div class="actions">
+    <button onclick="openAI()">🤖 AI</button>
+    <button onclick="logout()">🚪 Logout</button>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <h1>🎯 Aptitude Roulette</h1>
+
+    <div class="filters">
+      <button onclick="setTopic('All')">All</button>
+      <button onclick="setTopic('Quant')">Quant</button>
+      <button onclick="setTopic('Logical')">Logical</button>
+    </div>
+
+    <button class="spin" onclick="spin()">🎲 SPIN</button>
+
+    <div class="timer">⏱ <span id="time">60</span>s</div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+  <div id="questionBox">Spin to get question</div>
+
+  <div id="optionsBox"></div>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

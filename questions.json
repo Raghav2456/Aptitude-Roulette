@@ -1,0 +1,32 @@
+[
+  {
+    "question": "If 2x + 5 = 15, find x",
+    "options": ["2", "3", "5", "10"],
+    "correctAnswer": "5",
+    "topic": "aptitude"
+  },
+  {
+    "question": "Find next number: 2, 4, 8, 16, ?",
+    "options": ["18", "24", "32", "20"],
+    "correctAnswer": "32",
+    "topic": "logical"
+  },
+  {
+    "question": "If 5 men complete work in 10 days, how many days will 10 men take?",
+    "options": ["2", "5", "10", "20"],
+    "correctAnswer": "5",
+    "topic": "aptitude"
+  },
+  {
+    "question": "Find odd one out: Apple, Banana, Mango, Car",
+    "options": ["Apple", "Banana", "Mango", "Car"],
+    "correctAnswer": "Car",
+    "topic": "logical"
+  },
+  {
+    "question": "What is 25% of 200?",
+    "options": ["25", "50", "75", "100"],
+    "correctAnswer": "50",
+    "topic": "aptitude"
+  }
+]
